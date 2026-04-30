@@ -1,0 +1,18 @@
+{
+    "name": "blooket-cheats-bookmarklet",
+    "version": "1.0.0",
+    "private": true,
+    "description": "Self-hosted Blooket-Cheats bookmarklet bundle. Replaces the original .zip with a TypeScript module + Vercel/Cloudflare deployment so the bookmarklets no longer depend on raw.githubusercontent.com or gui-logger.onrender.com.",
+    "license": "AGPL-3.0",
+    "scripts": {
+        "dev": "vercel dev",
+        "build": "tsc --noEmit",
+        "deploy": "vercel deploy --prod"
+    },
+    "dependencies": {
+        "@vercel/node": "^3.2.0"
+    },
+    "devDependencies": {
+        "typescript": "^5.4.0"
+    }
+}

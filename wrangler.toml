@@ -1,0 +1,10 @@
+# Cloudflare Pages configuration.
+#
+# `pages_build_output_dir` points at the unzipped Blooket-Cheats tree so
+# `/cheats/Bookmarklets.html`, `/autoupdate/timestamps/*.png`, etc. are
+# all uploaded as static assets. The Pages function in functions/_middleware.ts
+# performs URL substitution at request time.
+
+name = "blooket-cheats"
+compatibility_date = "2025-01-01"
+pages_build_output_dir = "./Blooket-Cheats-main"

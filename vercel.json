@@ -1,0 +1,12 @@
+{
+    "$schema": "https://openapi.vercel.sh/vercel.json",
+    "functions": {
+        "api/serve.ts": {
+            "includeFiles": "Blooket-Cheats-main/**"
+        }
+    },
+    "rewrites": [
+        { "source": "/", "destination": "/api/serve?path=/" },
+        { "source": "/(.*)", "destination": "/api/serve?path=/$1" }
+    ]
+}
